@@ -438,10 +438,3 @@ Add Streamlit web app screenshots here:
 - Add model versioning and experiment tracking.
 - Add dataset source and data dictionary documentation.
 
-## Author
-
-**Ritesh**
-
-GitHub: [RIT8603](https://github.com/RIT8603)
-
-Project repository: [churn_prediction](https://github.com/RIT8603/churn_prediction.git)
