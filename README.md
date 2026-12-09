@@ -13,12 +13,6 @@ Try the deployed Streamlit app here:
 
 **[Customer Churn Prediction System - Render Live App](https://churn-prediction-3ro1.onrender.com/)**
 
-## Repository
-
-GitHub repository:
-
-**[https://github.com/RIT8603/churn_prediction.git](https://github.com/RIT8603/churn_prediction.git)**
-
 ## Project Overview
 
 Customer churn is a major business problem for subscription-based companies. This project uses historical telecom customer data to train and compare multiple machine learning models, then serves the best model through an interactive Streamlit web app.
